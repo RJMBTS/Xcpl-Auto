@@ -1,0 +1,8 @@
+{
+  "name": "xtream-m3u-generator",
+  "version": "1.0.0",
+  "main": "api/m3u.js",
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}
