@@ -55,15 +55,15 @@ module.exports = async (req, res) => {
   <!DOCTYPE html>
   <html>
   <head>
-    <title>Auto Xtream → M3U Generator</title>
+    <title>RJM Xtreme Pro → M3U Generator</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   </head>
 
   <body style="font-family: Arial; padding: 20px; background: #f0f0f0;">
     <div style="max-width: 500px; margin: auto; background:#fff; padding: 25px; border-radius: 10px;">
-      <h2>🎬 Auto Xtream → M3U Generator</h2>
+      <h2>🎬 RJM Xtreme Pro → M3U Generator</h2>
 
-      <p>Enter your Xtream login — groups will load automatically.</p>
+      <p>Ingest Xtreme Credentials </p>
 
       <form id="xtreamForm" method="POST" action="" style="margin-top:20px;">
 
